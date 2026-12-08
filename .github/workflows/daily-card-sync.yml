@@ -43,6 +43,11 @@ jobs:
           npm install playwright
           npx playwright install chromium --with-deps
 
+      - name: Verify food disposer category contract
+        run: |
+          node scripts/verify-food-disposer-card.mjs
+          node scripts/verify-food-disposer-card-render.mjs
+
       - name: Run daily sync
         run: node scripts/daily-sync.js
         env:
