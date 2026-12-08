@@ -541,63 +541,59 @@
             </div>
           </div>
 
-          <!-- SLOT 2: 게이지(letter) + 4지표 — 종합 78.3 → A, dasharray = 129 165 -->
+          <!-- SLOT 2: 본사 제품정보 기반 핵심 사양 -->
           <div class="summary">
             <svg viewBox="0 0 100 100" width="100" height="100" style="display:block;flex-shrink:0">
               <path d="M 25.25 74.75 A 35 35 0 1 1 74.75 74.75" fill="none" stroke="var(--color-border-tertiary)" stroke-width="6" stroke-linecap="round"/>
               <path d="M 25.25 74.75 A 35 35 0 1 1 74.75 74.75" fill="none" stroke="var(--g-2-5)" stroke-width="6" stroke-linecap="round" stroke-dasharray="124 165"/>
-              <text x="50" y="40" text-anchor="middle" font-size="9" fill="var(--color-text-secondary)" style="font-family:'Pretendard',sans-serif">종합 평가</text>
-              <text x="50" y="62" text-anchor="middle" font-size="26" fill="var(--g-2-5)" style="font-family:'Pretendard',sans-serif;font-weight:700">B+</text>
+              <text x="50" y="40" text-anchor="middle" font-size="9" fill="var(--color-text-secondary)" style="font-family:'Pretendard',sans-serif">처리 용량</text>
+              <text x="50" y="62" text-anchor="middle" font-size="26" fill="var(--g-2-5)" style="font-family:'Pretendard',sans-serif;font-weight:700">5L</text>
             </svg>
-            <div class="mgrid"><div class="m"><span class="ml">렌탈료</span><span class="grade-badge g-Bplus">우수<small>B+</small></span></div><div class="m"><span class="ml">정수성능</span><span class="grade-badge g-A">추천<small>A</small></span></div><div class="m"><span class="ml">위생관리</span><span class="grade-badge g-Bplus">우수<small>B+</small></span></div><div class="m"><span class="ml">편의기능</span><span class="grade-badge g-Bplus">우수<small>B+</small></span></div></div>
+            <div class="mgrid"><div class="m"><span class="ml">처리방식</span><span class="g-d">투입·건조·분쇄</span></div><div class="m"><span class="ml">처리용량</span><span class="g-d">최대 5L</span></div><div class="m"><span class="ml">탈취방식</span><span class="g-d">3중 복합 탈취 필터</span></div><div class="m"><span class="ml">설치방식</span><span class="g-d">프리스탠드</span></div></div>
           </div>
 
           <!-- SLOT 3: 스펙요약 8칸 (v0.2.6 — .rec 흡수: 방문관리·소유권 운영정보 편입) -->
           <div class="specs">
             <div class="sc"><div class="sl">렌탈료</div><div class="sv">월 31,500원</div></div>
             <div class="sc"><div class="sl">브랜드</div><div class="sv">스마트카라</div></div>
-            <div class="sc"><div class="sl">월렌탈료</div><div class="sv">3만원대</div></div>
-            <div class="sc"><div class="sl">규격</div><div class="sv">상세페이지 하단 참고</div></div>
+            <div class="sc"><div class="sl">처리용량</div><div class="sv">최대 5L</div></div>
+            <div class="sc"><div class="sl">규격</div><div class="sv">299 × 500 × 380mm</div></div>
             <div class="sc"><div class="sl">색상</div><div class="sv">라이트 베이지 or 스노우 화이트</div></div>
+            <div class="sc"><div class="sl">제조국</div><div class="sv">대한민국</div></div>
           </div>
 
           <!-- SLOT 4: 기본정보 + 강점 (.rec 제거 — 스펙 그리드에 편입됨) -->
           <div class="sec">
-            <div class="sec-t">기본정보 · 설치 형태</div>
+            <div class="sec-t">기본정보 · 처리 방식</div>
             <div class="pills">
-              <span class="pill on">데스크형 (저수조)</span>
-              <span class="pill">스탠드형</span>
-              <span class="pill">언더싱크</span>
-              <span class="pill">직수형 슬림</span>
+              <span class="pill on">건조·분쇄식</span>
+              <span class="pill on">최대 5L</span>
+              <span class="pill on">독립형 설치</span>
+              <span class="pill on">스토리지 타워 포함</span>
             </div>
 
             <!-- .rental-terms — 약정·의무사용·위약금. v0.3.8: 약정·의무사용 기간에 ⓘ 툴팁 추가 -->
             <div class="rental-terms">
               <div class="rt-r">
-                <span class="rt-l">약정 기간
-                  <details class="help"><summary aria-label="약정 기간 설명"></summary><div class="help-pop"><strong>약정 기간</strong>은 렌탈 계약의 전체 기간입니다. 이 기간 동안 매월 렌탈료를 납부하며, 종료 시점에 제품 소유권이 이전(또는 반환)됩니다. 약정을 채워야 광고된 월 렌탈료가 유지됩니다.</div></details>
-                </span>
-                <span class="rt-v">60개월</span>
+                <span class="rt-l">60개월 월 렌탈료</span>
+                <span class="rt-v">31,500원</span>
               </div>
               <div class="rt-r">
-                <span class="rt-l">의무 사용 기간
-                  <details class="help"><summary aria-label="의무 사용 기간 설명"></summary><div class="help-pop"><strong>의무 사용 기간</strong>은 위약금이 부과되는 최소 기간입니다. 이 기간이 지난 뒤 해지하면 별도 위약금 없이 자유로운 해지가 가능합니다. 약정 기간보다 짧은 게 일반적이며, 짧을수록 사용자에게 유리합니다.</div></details>
-                </span>
-                <span class="rt-v">36개월</span>
+                <span class="rt-l">48개월 월 렌탈료</span>
+                <span class="rt-v">38,500원</span>
               </div>
-              <div class="rt-r"><span class="rt-l">중도해지 위약금</span><span class="rt-v">잔여 렌탈료 50%</span></div>
+              <div class="rt-r"><span class="rt-l">36개월 월 렌탈료</span><span class="rt-v">49,500원</span></div>
             </div>
 
-            <!-- .strengths — .rec와 중복되는 "4개월 코디 방문관리"·"60개월 후 소유권 이전" 칩 제거,
-                 다른 운영(분리세척 코크)·혜택(무상 A/S 6개월) 강점으로 교체 -->
-            <div class="strengths"><span class="strength-chip"><i class="ti ti-currency-won"></i>월 31,500원</span><span class="strength-chip"><i class="ti ti-ruler-measure"></i>상세페이지 하단 참고</span><span class="strength-chip"><i class="ti ti-shield-check"></i>스마트카라</span></div>
+            <!-- .strengths — 본사 제품 사양에서 확인된 항목만 표시 -->
+            <div class="strengths"><span class="strength-chip"><i class="ti ti-recycle"></i>투입·건조·분쇄</span><span class="strength-chip"><i class="ti ti-box"></i>최대 5L</span><span class="strength-chip"><i class="ti ti-ruler-measure"></i>299 × 500 × 380mm</span><span class="strength-chip"><i class="ti ti-shield-check"></i>국내 제조</span></div>
           </div>
 
           <!-- SLOT 5: 페르소나 Top 3 -->
           <div class="sec">
             <div class="sec-t">이런 분에게 추천해요</div>
             <div class="persona">
-              <div class="p"><div class="p-top"><i class="ti ti-home"></i><span class="rec-p-level-1">매우 추천</span></div><div class="rec-p-title">합리적 가격 선호 1인·신혼</div><div class="p-d">월 31,500원 부담 없는 진입, 핵심 기능 충분</div><div class="feat-btns"><span class="feat-btn">가성비</span><span class="feat-btn">컴팩트</span><span class="feat-btn">기본 기능</span></div></div><div class="p"><div class="p-top"><i class="ti ti-users"></i><span class="rec-p-level-1">매우 추천</span></div><div class="rec-p-title">3-4인 가족 표준 사용</div><div class="p-d">가족 단위 일상 사용에 적합</div><div class="feat-btns"><span class="feat-btn">표준 용량</span><span class="feat-btn">검증된 브랜드</span><span class="feat-btn">A/S 안심</span></div></div><div class="p"><div class="p-top"><i class="ti ti-shield-check"></i><span class="rec-p-level-2">추천</span></div><div class="rec-p-title">신뢰성 우선 사용자</div><div class="p-d">대기업 브랜드 + 검증된 모델 선호 — A/S·내구성 우선</div><div class="feat-btns"><span class="feat-btn">브랜드</span><span class="feat-btn">A/S</span><span class="feat-btn">내구성</span></div></div>
+              <div class="p"><div class="p-top"><i class="ti ti-recycle"></i><span class="rec-p-level-1">추천</span></div><div class="rec-p-title">건조·분쇄형을 찾는 고객</div><div class="p-d">음식물을 투입해 건조한 뒤 분쇄하는 독립형 제품</div><div class="feat-btns"><span class="feat-btn">건조</span><span class="feat-btn">분쇄</span><span class="feat-btn">독립형</span></div></div><div class="p"><div class="p-top"><i class="ti ti-box"></i><span class="rec-p-level-1">추천</span></div><div class="rec-p-title">5L 용량과 타워 구성이 필요한 고객</div><div class="p-d">최대 5L 본체와 스토리지 타워가 포함된 패키지</div><div class="feat-btns"><span class="feat-btn">최대 5L</span><span class="feat-btn">타워 포함</span></div></div><div class="p"><div class="p-top"><i class="ti ti-palette"></i><span class="rec-p-level-2">추천</span></div><div class="rec-p-title">주방 색상을 맞추려는 고객</div><div class="p-d">라이트 베이지와 스노우 화이트 중 선택</div><div class="feat-btns"><span class="feat-btn">라이트 베이지</span><span class="feat-btn">스노우 화이트</span></div></div>
             </div>
           </div>
 
@@ -607,29 +603,29 @@
             <div class="spec-collapse-body">
 
             <!-- step-1-start -->
-            <div class="step-h"><span class="step-n">1</span><span class="step-title">정수성능</span><span class="grade-badge g-A" style="margin-left:auto">추천<small>A</small></span></div>
-            <div class="step-sum">정수 전용 필터 적용.</div>
+            <div class="step-h"><span class="step-n">1</span><span class="step-title">처리성능</span><span class="g-d" style="margin-left:auto">본사 사양</span></div>
+            <div class="step-sum"><strong>투입·건조·분쇄</strong> 방식으로 최대 <strong>5L</strong>를 처리합니다.</div>
             <details class="step-details">
               <summary>자세히 보기</summary>
-              <div class="field"><div class="field-l">출수 종류</div><div class="pills"><span class="pill">냉수</span><span class="pill">온수</span><span class="pill">정수</span><span class="pill">얼음</span><span class="pill">살균수</span></div></div><div class="field"><div class="field-l">필터 종류</div><div class="pills"><span class="pill">RO 역삼투압</span><span class="pill">UF 중공사막</span><span class="pill">나노필터</span></div></div><div class="field"><div class="field-l">필터 단계</div><div class="pills"><span class="pill">1단</span><span class="pill">2단</span><span class="pill">3단</span><span class="pill">4단+</span></div></div>
+              <div class="field"><div class="spec-line"><span class="sll">처리 방식</span><span class="slv">투입 · 건조 · 분쇄</span></div><div class="spec-line"><span class="sll">처리 용량</span><span class="slv">최대 5L</span></div><div class="spec-line"><span class="sll">소비전력</span><span class="slv">1kW · 월 45kWh 이하</span></div></div>
             </details>
             <!-- step-1-end -->
 
             <!-- step-2-start -->
-            <div class="step-h"><span class="step-n">2</span><span class="step-title">위생관리</span><span class="grade-badge g-Bplus" style="margin-left:auto">우수<small>B+</small></span></div>
-            <div class="step-sum">정기 방문 위생 케어.</div>
+            <div class="step-h"><span class="step-n">2</span><span class="step-title">탈취·관리</span><span class="g-d" style="margin-left:auto">본사 사양</span></div>
+            <div class="step-sum"><strong>3중 복합 탈취 필터</strong>를 사용하는 제품입니다.</div>
             <details class="step-details">
               <summary>자세히 보기</summary>
-              <div class="field"><div class="field-l">살균 방식</div><div class="pills"><span class="pill">UV 살균</span><span class="pill">자동살균</span><span class="pill">고온살균</span><span class="pill">전해수</span></div></div><div class="field"><div class="field-l">위생 기능</div><div class="pills"><span class="pill">분리세척 코크</span><span class="pill">무빙코크</span><span class="pill">자동잔수비움</span></div></div><div class="field"><div class="field-l">저수조 재질</div><div class="pills"><span class="pill">스테인리스</span><span class="pill">트라이탄</span><span class="pill">PP 항균</span><span class="pill">직수형</span></div></div>
+              <div class="field"><div class="spec-line"><span class="sll">탈취 방식</span><span class="slv">3중 복합 탈취 필터</span></div><div class="spec-line"><span class="sll">제조원</span><span class="slv">(주)스마트카라</span></div><div class="spec-line"><span class="sll">품질보증</span><span class="slv">관련법 및 소비자분쟁해결기준에 따름</span></div></div>
             </details>
             <!-- step-2-end -->
 
             <!-- step-3-start -->
-            <div class="step-h"><span class="step-n">3</span><span class="step-title">편의기능</span><span class="grade-badge g-Bplus" style="margin-left:auto">우수<small>B+</small></span></div>
-            <div class="step-sum">표준 편의 기능.</div>
+            <div class="step-h"><span class="step-n">3</span><span class="step-title">설치·크기</span><span class="g-d" style="margin-left:auto">본사 사양</span></div>
+            <div class="step-sum"><strong>프리스탠드 독립형</strong>이며 스토리지 타워가 포함됩니다.</div>
             <details class="step-details">
               <summary>자세히 보기</summary>
-              <div class="field"><div class="field-l">편의 기능</div><div class="pills"><span class="pill">정량출수</span><span class="pill">필터교환알림</span><span class="pill">IoT 앱</span><span class="pill">맞춤출수</span><span class="pill">자가진단</span></div></div><div class="field"><div class="field-l">디스플레이</div><div class="pills"><span class="pill">LED 디스플레이</span><span class="pill">OLED 디스플레이</span><span class="pill">터치패널</span></div></div>
+              <div class="field"><div class="spec-line"><span class="sll">설치 방식</span><span class="slv">프리스탠드 방식(독립형)</span></div><div class="spec-line"><span class="sll">제품 규격</span><span class="slv">299(W) × 500(D) × 380(H)mm</span></div><div class="spec-line"><span class="sll">중량</span><span class="slv">18.5kg</span></div></div>
             </details>
             <!-- step-3-end -->
             </div>
@@ -641,7 +637,6 @@
             <div class="gift">
               <div class="gift-r"><span class="gift-tag">예상 최대 지원금</span><span class="gift-db">내부 DB 연동 예정</span></div>
               <div class="gift-r"><span class="gift-tag">빌리조 혜택</span><span class="gift-v"><strong>초기비용 0원</strong> + 롯데·삼성카드 청구할인</span></div>
-              <div class="gift-r"><span class="gift-tag">제조사 프로모션</span><span class="gift-v"><strong>6개월 무상 A/S</strong> + 패키지 추가 시 월 2,000원 할인</span></div>
             </div>
           </div>
 

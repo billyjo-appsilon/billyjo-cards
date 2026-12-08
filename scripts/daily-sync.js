@@ -185,6 +185,7 @@ const FAMILIES = {
   F09: ['마사지·운동성능','안전·내구','편의·디자인'], F10: ['케어성능','위생관리','편의기능'],
   F11: ['편안함·내구','소재·위생','디자인·기능'], F12: ['주행성능','배터리·안전','편의기능'],
   F13: ['보안성능','연결·내구','편의기능'], F14: ['업무성능','내구·보안','관리·편의'],
+  F15: ['처리성능','탈취·관리','설치·편의'],
 };
 function detectFamily(name) {
   const n = name || '';
@@ -193,6 +194,7 @@ function detectFamily(name) {
   if (/공기청정|에어컨|냉난방|제습기|환기|보일러|공청기/.test(n)) return 'F03';
   if (/청소기|로봇청소/.test(n)) return 'F04';
   if (/냉장|김치|냉동|와인셀러|얼음/.test(n)) return 'F05';
+  if (/음식물\s*처리|음식물처리/.test(n)) return 'F15';
   if (/세탁|건조|스타일러/.test(n)) return 'F06';
   if (/식기세척|커피머신|인덕션|에어프라이|레인지|밥솥/.test(n)) return 'F07';
   if (/TV|노트북|모니터|빔프로젝터/.test(n)) return 'F08';
@@ -399,6 +401,17 @@ function renderCard(pid, d, template) {
     '<div class="specs">\n            ' + specsHtml + '\n          </div>\n\n          <!-- SLOT 4');
   html = html.replace(/<div class="strengths">[\s\S]*?<\/div>/,
     '<div class="strengths">' + chips + '</div>');
+  if (family === 'F15') {
+    const foodPills = [
+      d.specs['처리방식'], d.specs['처리용량'] || d.specs['용량'],
+      d.specs['설치방식'] || d.specs['설치형태'], d.specs['탈취방식'],
+    ].filter(Boolean).map((value) => '<span class="pill on">' + escapeHtml(value) + '</span>').join('');
+    html = html.replace(
+      /<div class="sec-t">기본정보 · 설치 형태<\/div>\s*<div class="pills">[\s\S]*?<\/div>/,
+      '<div class="sec-t">기본정보 · 처리 방식</div>\n            <div class="pills">' +
+        (foodPills || '<span class="pill on">음식물 처리기</span>') + '</div>'
+    );
+  }
   html = html.replace(/<div class="persona">[\s\S]*?<\/div>\s*\n\s*<\/div>\s*\n\s*<!-- SLOT 6/,
     '<div class="persona">\n              ' + personasHtml + '\n            </div>\n          </div>\n\n          <!-- SLOT 6');
   // v0.5.0: 앵커 주석 기반 정규식으로 step block 교체 — 비-탐욕 종료가 내부 <details>에서 끊기던 버그 차단.
