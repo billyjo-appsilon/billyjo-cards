@@ -28,7 +28,13 @@ try {
     }));
     assert.match(result.text, /투입·건조·분쇄/);
     assert.match(result.text, /최대 5L/);
-    assert.doesNotMatch(result.text, /월 1,400원|월 26,400원/);
+    assert.match(result.text, /본사 제로렌탈 · 48개월 조건/);
+    assert.match(result.text, /본사 프로모션가 월 9,300원부터/);
+    assert.match(result.text, /제휴카드 적용가 월 1,400원부터/);
+    assert.match(result.text, /2026\.11\.01 ~ 2026\.12\.31/);
+    assert.match(result.text, /빌리조에서 동일 조건으로 상담·신청 가능/);
+    assert.match(result.text, /전월 실적 등 카드사 조건 충족 시 적용/);
+    assert.doesNotMatch(result.text, /월 26,400원/);
     assert.doesNotMatch(result.text, /정수성능|저수조|직수형|역삼투압|정량출수/);
     assert.equal(result.overflow, false, `${width}px horizontal overflow`);
     assert.deepEqual(errors, [], `${width}px page errors`);
